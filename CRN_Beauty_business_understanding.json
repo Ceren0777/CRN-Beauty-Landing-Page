@@ -1,0 +1,55 @@
+{
+  "project_name": "CRN Beauty — Güvenli Ýçerik Analizi Sonrasý Dönüþüm Tahmini",
+  "problem_statement": "Kullanýcýnýn içerik analizi sonrasý 90 gün içinde güvenli/temiz etiketli ürünü satýnama olasýlýðýný tahmin etmek.",
+  "stakeholders": [
+    {
+      "name": "Ceren",
+      "role": "Ýþletme Sahibi",
+      "expectations": "Marka güveni, veri gizliliði"
+    },
+    {
+      "name": "Users",
+      "role": "End Users",
+      "expectations": "Þeffaf içerik, veri gizliliði"
+    },
+    {
+      "name": "Security Team",
+      "role": "Siber Güvenlik",
+      "expectations": "API/key þifreleme"
+    }
+  ],
+  "primary_kpis": [
+    {
+      "name": "secure_content_conversion_90d",
+      "type": "binary",
+      "target": "increase baseline by X%"
+    },
+    {
+      "name": "ROC_AUC",
+      "type": "ml_metric",
+      "goal": 0.8
+    }
+  ],
+  "constraints": [
+    "KVKK/GDPR",
+    "No PII in dataset dumps",
+    "Max latency for online scoring <200ms"
+  ],
+  "data_availability": {
+    "sources": [
+      "product_inci_db (CSV/SQL)",
+      "user_analysis_logs (encrypted)",
+      "purchase_history (orders DB)"
+    ],
+    "access_notes": "Requires DB read credentials and security-approved export pipeline",
+    "sample_rows_needed": 1000
+  },
+  "timeline_weeks": 8,
+  "deliverables": [
+    "EDA notebook",
+    "Feature spec",
+    "Baseline model notebook",
+    "Evaluation report",
+    "Deployment runbook"
+  ]
+}

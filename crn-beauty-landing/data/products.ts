@@ -1,0 +1,71 @@
+export const products = {
+    "Cilt Bakımı": [
+        { name: "Temizleme Losyonu", desc: "Hassas ciltler için nazik temizleyici.", price: 245, image: "https://images.unsplash.com/photo-1556228552-523cd11b9612?auto=format&fit=crop&w=400&q=80" },
+        { name: "Temizleme Jel", desc: "Yağlı ciltler için derinlemesine arındırıcı.", price: 230, image: "https://images.unsplash.com/photo-1556228720-19875c4b82d7?auto=format&fit=crop&w=400&q=80" },
+        { name: "Tonik", desc: "Gözenek sıkılaştırıcı ve dengeleyici.", price: 180, image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" },
+        { name: "Nemlendirici Krem", desc: "24 saat etkili yoğun nem desteği.", price: 450, image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=400&q=80" },
+        { name: "Güneş Koruyucu", desc: "SPF 50+ geniş spektrumlu koruma.", price: 520, image: "https://images.unsplash.com/photo-1532413992378-f169aca2631d?auto=format&fit=crop&w=400&q=80" },
+        { name: "Nemlendirici Maske", desc: "Kuru ciltler için anında rahatlama.", price: 150, image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=400&q=80" },
+        { name: "Aydınlatıcı Maske", desc: "C vitamini ile ışıltı verici bakım.", price: 160, image: "https://images.unsplash.com/photo-1554558296-3c58908ec584?auto=format&fit=crop&w=400&q=80" },
+        { name: "Temizleyici Maske", desc: "Kil bazlı detoks etkisi.", price: 150, image: "https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=400&q=80" },
+        { name: "Anti-Aging Serum", desc: "İnce çizgi ve kırışıklık karşıtı.", price: 680, image: "https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?auto=format&fit=crop&w=400&q=80" },
+        { name: "Nemlendirici Serum", desc: "Hyaluronik asit bombası.", price: 590, image: "https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?auto=format&fit=crop&w=400&q=80" },
+        { name: "Leke Giderici Serum", desc: "Cilt tonu eşitleyici formül.", price: 620, image: "https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&w=400&q=80" },
+        { name: "Göz Çevresi Kremi", desc: "Morluk ve şişlik karşıtı.", price: 380, image: "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=400&q=80" },
+        { name: "Cilt Temizleme Pedi", desc: "Çift taraflı peeling etkili.", price: 85, image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=80" },
+        { name: "Nemlendirici Ped", desc: "Tonik etkili pratik bakım.", price: 90, image: "https://images.unsplash.com/photo-1556228720-19875c4b82d7?auto=format&fit=crop&w=400&q=80" },
+        { name: "Maske Pedi", desc: "Bölgesel bakım için özel pedler.", price: 95, image: "https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=400&q=80" }
+    ],
+    "Vücut Bakımı": [
+        { name: "Vücut Losyonu", desc: "Hızlı emilen ipeksi dokunuş.", price: 210, image: "https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?auto=format&fit=crop&w=400&q=80" },
+        { name: "Vücut Peelingi", desc: "Ölü derilerden arındıran şeker peelingi.", price: 240, image: "https://images.unsplash.com/photo-1619451334792-150fd785ee74?auto=format&fit=crop&w=400&q=80" },
+        { name: "Vücut Maskesi", desc: "Tüm vücut için spa etkisi.", price: 280, image: "https://images.unsplash.com/photo-1556228552-523cd11b9612?auto=format&fit=crop&w=400&q=80" },
+        { name: "Vücut Yağı", desc: "Işıltılı ve besleyici kuru yağ.", price: 320, image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=400&q=80" },
+        { name: "Vücut Spreyi", desc: "Ferahlatıcı mist.", price: 140, image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" },
+        { name: "Deodorant", desc: "Alüminyum içermeyen doğal koruma.", price: 120, image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=400&q=80" },
+        { name: "Nemlendirici Vücut Pedi", desc: "Duş sonrası pratik nemlendirme.", price: 110, image: "https://images.unsplash.com/photo-1561633543-9dd6452d195b?auto=format&fit=crop&w=400&q=80" },
+        { name: "Temizleyici Vücut Pedi", desc: "Seyahat dostu temizlik.", price: 100, image: "https://images.unsplash.com/photo-1556228722-dca889980536?auto=format&fit=crop&w=400&q=80" },
+        { name: "Vücut Maske Pedi", desc: "Sorunlu bölgeler için yoğun bakım.", price: 130, image: "https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=400&q=80" }
+    ],
+    "Saç Bakımı": [
+        { name: "Şampuan", desc: "Sülfatsız, renk koruyucu formül.", price: 190, image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Kremi", desc: "Kolay tarama ve yumuşaklık.", price: 190, image: "https://images.unsplash.com/photo-1585232561307-3f8d4051a317?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Maskesi", desc: "Yıpranmış saçlar için onarıcı.", price: 250, image: "https://images.unsplash.com/photo-1530630458144-014709e10016?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Serumu", desc: "Kırık uç onarıcı ve elektriklenme karşıtı.", price: 340, image: "https://images.unsplash.com/photo-1620917670397-a333b79fdd65?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Spreyi", desc: "Güçlü tutuş sağlayan şekillendirici.", price: 210, image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Jeli", desc: "Islak görünüm veren şekillendirici.", price: 160, image: "https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Mousse", desc: "Hacim veren köpük.", price: 180, image: "https://images.unsplash.com/photo-1556228552-523cd11b9612?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Boyası", desc: "Amonyaksız, doğal içerikli boya.", price: 220, image: "https://images.unsplash.com/photo-1598452963314-b09f397a5c48?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Fırçası", desc: "Saçı kırmadan açan özel dişli fırça.", price: 150, image: "https://images.unsplash.com/photo-1590159763121-7c9c31e45901?auto=format&fit=crop&w=400&q=80" },
+        { name: "Nemlendirici Saç Pedi", desc: "Durulanmayan bakım.", price: 130, image: "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&w=400&q=80" },
+        { name: "Saç Maskesi Pedi", desc: "Bone şeklinde pratik maske.", price: 140, image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=400&q=80" }
+    ],
+    "Tırnak & El & Ayak": [
+        { name: "Tırnak Cilası", desc: "Uzun süre kalıcı parlaklık.", price: 75, image: "https://images.unsplash.com/photo-1632973547754-0174780521c1?auto=format&fit=crop&w=400&q=80" },
+        { name: "Tırnak Besleyici Yağ", desc: "Kütikül yumuşatıcı vitaminli yağ.", price: 110, image: "https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?auto=format&fit=crop&w=400&q=80" },
+        { name: "Tırnak Makası", desc: "Paslanmaz çelik profesyonel makas.", price: 180, image: "https://images.unsplash.com/photo-1599694065668-3c467dfa8123?auto=format&fit=crop&w=400&q=80" },
+        { name: "Tırnak Törpüsü", desc: "Cam törpü ile pürüzsüz sonuç.", price: 90, image: "https://images.unsplash.com/photo-1610420785084-2195ec4ec159?auto=format&fit=crop&w=400&q=80" },
+        { name: "El Kremi", desc: "Çatlak onarıcı yoğun formül.", price: 130, image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" },
+        { name: "Ayak Kremi", desc: "Topuk yumuşatıcı üre içerikli krem.", price: 140, image: "https://images.unsplash.com/photo-1556228552-523cd11b9612?auto=format&fit=crop&w=400&q=80" },
+        { name: "El Maskesi", desc: "Eldiven şeklinde nem bombası.", price: 95, image: "https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=400&q=80" },
+        { name: "Ayak Maskesi", desc: "Soyulabilir ayak peeling maskesi.", price: 110, image: "https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=400&q=80" },
+        { name: "El/Ayak Peelingi", desc: "Ölü deriyi nazikçe temizler.", price: 160, image: "https://images.unsplash.com/photo-1556228720-19875c4b82d7?auto=format&fit=crop&w=400&q=80" },
+        { name: "Temizleyici Ped", desc: "Asetonsuz oje çıkarıcı ped.", price: 65, image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=80" }
+    ],
+    "Makyaj": [
+        { name: "Fondöten", desc: "Ciltle bütünleşen doğal bitiş.", price: 550, image: "https://images.unsplash.com/photo-1631729371254-42c2892f0e6e?auto=format&fit=crop&w=400&q=80" },
+        { name: "Ruj", desc: "Mat ve kalıcı renkler.", price: 320, image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=400&q=80" },
+        { name: "Ruj Altı Kremi", desc: "Dudak bazı ve nemlendirici.", price: 180, image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" },
+        { name: "Oje", desc: "Hızlı kuruyan trend renkler.", price: 80, image: "https://images.unsplash.com/photo-1632973547754-0174780521c1?auto=format&fit=crop&w=400&q=80" },
+        { name: "Pudra", desc: "Sabitleyici transparan pudra.", price: 380, image: "https://images.unsplash.com/photo-1596462502278-27bfdd403348?auto=format&fit=crop&w=400&q=80" },
+        { name: "Göz Kalemi", desc: "Akma yapmayan suya dayanıklı kalem.", price: 160, image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=400&q=80" },
+        { name: "Kirpik Maskarası", desc: "Hacim ve uzunluk veren maskara.", price: 420, image: "https://images.unsplash.com/photo-1591327206151-5227871b305e?auto=format&fit=crop&w=400&q=80" },
+        { name: "Kontur & Highlighter", desc: "Stick formunda pratik kontür.", price: 390, image: "https://images.unsplash.com/photo-1596462502278-27bfdd403348?auto=format&fit=crop&w=400&q=80" },
+        { name: "Allık", desc: "Doğal kızarıklık veren likit allık.", price: 350, image: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=80" },
+        { name: "Makyaj Fırçaları", desc: "Sentetik kıllı profesyonel set.", price: 650, image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=80" },
+        { name: "Makyaj Süngeri", desc: "Kusursuz uygulama için.", price: 90, image: "https://images.unsplash.com/photo-1596462502278-27bfdd403348?auto=format&fit=crop&w=400&q=80" },
+        { name: "Makyaj Temizleme Suyu", desc: "Miseller teknolojili temizleyici.", price: 170, image: "https://images.unsplash.com/photo-1556228552-523cd11b9612?auto=format&fit=crop&w=400&q=80" },
+        { name: "Makyaj Temizleme Mendili", desc: "Pratik temizlik.", price: 110, image: "https://images.unsplash.com/photo-1570194065650-d99fb4b8ccb0?auto=format&fit=crop&w=400&q=80" },
+        { name: "Makyaj Pedi", desc: "Yıkanabilir pamuk ped.", price: 140, image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=80" }
+    ]
+};
